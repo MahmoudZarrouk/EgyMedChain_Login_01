@@ -1,0 +1,8 @@
+<svg width="112" height="112" viewBox="0 0 112 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">موضع شعار وزارة الصحة والسكان</title>
+  <circle cx="56" cy="56" r="52" fill="#F8FAFC" stroke="#BFD6C8" stroke-width="4"/>
+  <circle cx="56" cy="56" r="42" fill="#E8F3EE"/>
+  <path d="M56 25c12 9 24 11 24 11v19c0 18-11 29-24 36-13-7-24-18-24-36V36s12-2 24-11Z" fill="#0B6B4D"/>
+  <path d="M52 40h8v14h14v8H60v14h-8V62H38v-8h14V40Z" fill="white"/>
+  <path d="M35 83c8 6 34 6 42 0" stroke="#B4232B" stroke-width="4" stroke-linecap="round"/>
+</svg>
